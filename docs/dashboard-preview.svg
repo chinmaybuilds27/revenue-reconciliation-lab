@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 400" role="img" aria-label="Revenue reconciliation synthetic case study dashboard">
+<rect width="900" height="400" fill="#eef3f7" rx="20"/>
+<g font-family="system-ui, sans-serif">
+<text x="40" y="45" fill="#176959" font-size="15" font-weight="700">FINANCE OPERATIONS / SIMULATED DATA</text>
+<text x="40" y="96" fill="#17324a" font-size="40" font-weight="700">Revenue reconciliation</text>
+<rect x="40" y="123" width="260" height="97" fill="white" rx="11"/>
+<text x="55" y="154" fill="#425d71" font-size="13">INVOICES</text>
+<text x="55" y="191" fill="#17324a" font-size="25" font-weight="700">4,800</text>
+<rect x="320" y="123" width="260" height="97" fill="white" rx="11"/>
+<text x="335" y="154" fill="#425d71" font-size="13">AGED ACTIONABLE BALANCE</text>
+<text x="335" y="191" fill="#17324a" font-size="25" font-weight="700">INR 261,023.50</text>
+<rect x="600" y="123" width="260" height="97" fill="white" rx="11"/>
+<text x="615" y="154" fill="#425d71" font-size="13">MATURED COLLECTION</text>
+<text x="615" y="191" fill="#17324a" font-size="25" font-weight="700">94.36%</text>
+<text x="40" y="256" fill="#17324a" font-size="17" font-weight="700">Largest aged balances by segment</text>
+<text x="40" y="294" font-size="15" fill="#17324a">Growth / Card</text>
+<rect x="246" y="280" width="385" height="17" fill="#238673" rx="5"/>
+<text x="678" y="294" font-size="15" fill="#17324a">INR 51,715.50</text>
+<text x="40" y="329" font-size="15" fill="#17324a">Growth / UPI</text>
+<rect x="246" y="315" width="357" height="17" fill="#238673" rx="5"/>
+<text x="678" y="329" font-size="15" fill="#17324a">INR 47,968.00</text>
+<text x="40" y="364" font-size="15" fill="#17324a">Scale / UPI</text>
+<rect x="246" y="350" width="253" height="17" fill="#238673" rx="5"/>
+<text x="678" y="364" font-size="15" fill="#17324a">INR 33,991.50</text>
+</g></svg>

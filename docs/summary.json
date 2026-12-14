@@ -1,0 +1,76 @@
+{
+  "as_of": "2026-10-31",
+  "invoices": 4800,
+  "gross_billed": 578720000,
+  "credits": 2148125,
+  "net_billed": 576571875,
+  "net_cash": 486102375,
+  "positive_open": 90599500,
+  "overpayments": 130000,
+  "aged_actionable": 26102350,
+  "aged_invoices": 253,
+  "refund_review": 1398900,
+  "orphan_events": 9,
+  "orphan_capture": 891000,
+  "replay_rows": 204,
+  "matured_invoices": 3713,
+  "matured_numerator": 419576950,
+  "matured_denominator": 444655400,
+  "matured_rate": 94.36,
+  "segments": [
+    {
+      "plan": "Growth",
+      "channel": "Card",
+      "count": 38,
+      "paise": 5171550
+    },
+    {
+      "plan": "Growth",
+      "channel": "UPI",
+      "count": 36,
+      "paise": 4796800
+    },
+    {
+      "plan": "Scale",
+      "channel": "UPI",
+      "count": 9,
+      "paise": 3399150
+    },
+    {
+      "plan": "Starter",
+      "channel": "Card",
+      "count": 71,
+      "paise": 3168650
+    },
+    {
+      "plan": "Scale",
+      "channel": "Card",
+      "count": 7,
+      "paise": 2599350
+    },
+    {
+      "plan": "Starter",
+      "channel": "UPI",
+      "count": 50,
+      "paise": 2270450
+    },
+    {
+      "plan": "Scale",
+      "channel": "Bank transfer",
+      "count": 5,
+      "paise": 1999500
+    },
+    {
+      "plan": "Growth",
+      "channel": "Bank transfer",
+      "count": 14,
+      "paise": 1723850
+    },
+    {
+      "plan": "Starter",
+      "channel": "Bank transfer",
+      "count": 23,
+      "paise": 973050
+    }
+  ]
+}

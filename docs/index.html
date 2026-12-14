@@ -1,0 +1,19 @@
+<!doctype html>
+<html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Revenue Reconciliation Lab</title>
+<style>
+body{background:#eef3f7;color:#17324a;font:16px system-ui;margin:0}main{max-width:980px;margin:auto;padding:40px 20px}
+h1{font-size:clamp(30px,6vw,50px);margin:.15em 0}h2{margin-top:33px}.eyebrow{color:#176959;font-weight:700;letter-spacing:.08em}
+p{line-height:1.6}.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));gap:12px}
+article,section{background:white;border-radius:12px;padding:17px;margin:5px 0}strong{display:block;font-size:1.2rem;margin-top:8px}
+table{width:100%;border-collapse:collapse;text-align:left}td,th{padding:9px;border-bottom:1px solid #dce5ec}.n{text-align:right}
+.bar{height:10px;background:#238673;border-radius:7px} .scroll{overflow-x:auto}footer{color:#425d71;margin-top:30px}
+</style><main><div class="eyebrow">FINANCE OPERATIONS · SYNTHETIC CASE STUDY</div>
+<h1>Revenue reconciliation</h1><p>Snapshot at 2026-10-31 UTC · 4,800 invoices · INR only</p>
+<div class="cards"><article><span>Net billed</span><strong>INR 5,765,718.75</strong></article><article><span>Net cash linked</span><strong>INR 4,861,023.75</strong></article><article><span>Aged collections queue</span><strong>INR 261,023.50</strong></article><article><span>Matured collection</span><strong>94.36%</strong></article></div>
+<h2>Where to start collections</h2><section class="scroll"><table><thead><tr><th>Plan</th><th>Channel</th><th class="n">Invoices</th><th class="n">Aged balance</th><th>Relative to top</th></tr></thead><tbody><tr><td>Growth</td><td>Card</td><td class="n">38</td><td class="n">INR 51,715.50</td><td><div class="bar" style="width:100%"></div></td></tr><tr><td>Growth</td><td>UPI</td><td class="n">36</td><td class="n">INR 47,968.00</td><td><div class="bar" style="width:93%"></div></td></tr><tr><td>Scale</td><td>UPI</td><td class="n">9</td><td class="n">INR 33,991.50</td><td><div class="bar" style="width:66%"></div></td></tr><tr><td>Starter</td><td>Card</td><td class="n">71</td><td class="n">INR 31,686.50</td><td><div class="bar" style="width:61%"></div></td></tr><tr><td>Scale</td><td>Card</td><td class="n">7</td><td class="n">INR 25,993.50</td><td><div class="bar" style="width:50%"></div></td></tr><tr><td>Starter</td><td>UPI</td><td class="n">50</td><td class="n">INR 22,704.50</td><td><div class="bar" style="width:44%"></div></td></tr><tr><td>Scale</td><td>Bank transfer</td><td class="n">5</td><td class="n">INR 19,995.00</td><td><div class="bar" style="width:39%"></div></td></tr><tr><td>Growth</td><td>Bank transfer</td><td class="n">14</td><td class="n">INR 17,238.50</td><td><div class="bar" style="width:33%"></div></td></tr><tr><td>Starter</td><td>Bank transfer</td><td class="n">23</td><td class="n">INR 9,730.50</td><td><div class="bar" style="width:19%"></div></td></tr></tbody></table>
+<p>Only unpaid, partial, or failed-payment balances more than seven days overdue. This is an investigation queue, not recognized loss.</p></section>
+<h2>Keep these out of the collection queue</h2><section><p><b>Refund review:</b> INR 13,989.00 positive balance pending review.
+<b>Unmatched receipts:</b> INR 8,910.00 across 9 unmatched records (the case study's unmatched records are all captures).
+<b>Overpayments:</b> INR 1,300.00. Replayed gateway rows dropped: 204.</p></section>
+<footer>Matured KPI includes invoices at least 14 days past due with positive net billing and no ledger-review flag. Cash is capped at invoice value for the KPI. Chart is generated from the same mart.</footer></main></html>
